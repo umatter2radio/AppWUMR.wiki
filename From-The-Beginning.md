@@ -20,9 +20,7 @@ WUMR’s programming centers on discovery and empathy. Sets move between eras an
 ## Notable shows & projects
 - Regular show: [Show Name] — a weekly mix that explores [themes]
 - Special broadcasts: guest DJ nights, benefit shows, and thematic specials
-- Collaborations: guest mixes and co-hosted episodes with community artists and producers
-
-(Replace bracketed text with specific show names, dates, and partner names as you like.)
+- Collaborations: guest mixes and co-hosted episodes with community artists 
 
 ## About Umatter2 — long bio
 Umatter2 is a radio host, DJ, and curator focused on using sound to build community. Raised on a diverse diet of records and radio, Umatter2 developed an approach that values context, emotional narrative, and a commitment to amplifying underrepresented voices. Over the course of a career that spans mixtapes, club nights, and community radio, Umatter2 has built a platform that blends deep listening with active engagement — hosting interviews, producing themed mixes, and supporting local artists through broadcasts and events.
@@ -34,8 +32,6 @@ Highlights:
 - Community work: benefit shows, mentorship, and collaborations with local arts organizations
 
 Personal note: music is a meeting place — for memory, for conversation, and for change. The show is designed to be a place where listeners can feel seen, inspired, and connected.
-
-(If you’d like a longer narrative, personal anecdotes, or quotes added here, tell me the details and I’ll weave them in.)
 
 ## Listening & archives
 - Live stream: [Insert stream URL]
